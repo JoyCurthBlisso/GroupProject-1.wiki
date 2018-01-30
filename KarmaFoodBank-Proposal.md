@@ -9,5 +9,7 @@ Customer Problem: Food waste in outrageous in America.  Restaurants throw away g
 
 This  app to connect restaurants and grocery stores and individuals and organizations who are in need.  Each day we will make a connection so that food the would be thrown away, can be donated to those in need to help stop the hunger problem and reduce food waste.
  
+[Project Mock Ups & High Level Architecture Diagram](https://github.com/JoyCurthBlisso/GroupProject-1/blob/master/Karma%20Food%20Bank.pdf)
+
 Project To Do List:
 https://github.com/JoyCurthBlisso/GroupProject-1/issues
